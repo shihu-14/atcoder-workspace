@@ -65,6 +65,7 @@ void solve()
     }
     cout << (b == 0 && a != 0 && d != 0 ? "No": "Yes") << '\n';
     // cout << (diff == 1 || (diff == 0 && (a == 0 || d == 0)) ? "Yes": "No") << '\n';
+    
 }
 
 int main()
